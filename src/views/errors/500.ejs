@@ -1,0 +1,9 @@
+<%- include("../partials/head", { pageTitle }) %>
+<main class="container error-page">
+  <span class="eyebrow">Error interno</span>
+  <h1>Algo no salió como esperábamos.</h1>
+  <p>Inténtalo nuevamente. Referencia: <%= requestId %></p>
+  <a class="button" href="/">Volver al inicio</a>
+</main>
+<%- include("../partials/footer") %>
+
