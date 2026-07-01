@@ -10,6 +10,8 @@
     "dev": "tsx watch src/server.ts",
     "build": "node scripts/build.mjs",
     "start": "node dist/app.js",
+    "db:check": "tsx src/database/cli/check.ts",
+    "db:migrate": "tsx src/database/cli/migrate.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "verify": "npm run typecheck && npm run test && npm run build"
@@ -19,6 +21,7 @@
     "ejs": "^6.0.1",
     "express": "^5.2.1",
     "helmet": "^8.2.0",
+    "mysql2": "^3.22.5",
     "zod": "^4.4.3"
   },
   "devDependencies": {

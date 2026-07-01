@@ -11,7 +11,11 @@ await mkdir(distDir, { recursive: true });
 
 await build({
   absWorkingDir: projectRoot,
-  entryPoints: [{ in: "src/server.ts", out: "app" }],
+  entryPoints: [
+    { in: "src/server.ts", out: "app" },
+    { in: "src/database/cli/check.ts", out: "db-check" },
+    { in: "src/database/cli/migrate.ts", out: "migrate" }
+  ],
   outdir: "dist",
   bundle: true,
   platform: "node",
